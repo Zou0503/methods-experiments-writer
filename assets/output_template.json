@@ -1,0 +1,62 @@
+{
+  "case_id": "example-material-000",
+  "methods_section": "（纯虚构格式示例）2.1 原料与分组：采用虚构样品组 Demo-G0 与 Demo-G1，两组虚构改性单体 Demo-M 的比例不同；其他组分按虚构配方表保持一致。步骤S1：输入为虚构原料 Demo-A、Demo-B；操作为按虚构质量比1:2混合，在虚构条件50°C下搅拌10 min；计划输出为均一的虚构前驱液；判断条件为静置后无可见分层，否则不进入下一步。（来源：assets/example_input/protocol.md:S1）步骤S2：输入为S1计划得到的前驱液；操作为按虚构参数20 mm s-1打印并在虚构波长405 nm下固化60 s；计划输出为虚构凝胶成形件；判断条件为外形完整且可剥离，否则记录失败。（来源：assets/example_input/protocol.md:S2）对虚构样品按虚构电化学方案测定阻抗，具体电位窗口为[无来源: 需作者确认: 电位窗口]。",
+  "experiments_section": "（纯虚构格式示例）方案设置两组来自3个独立制备批次（虚构值，来源：assets/example_input/plan.yaml:replicates）；仪器和测试方法按步骤S1–S2执行。目前没有真实原始数据与完成记录，因此不报告性能结论。虚构参数表的来源摘录只展示格式，不能挪作真实研究证据。",
+  "parameter_table": [
+    {
+      "parameter_name": "Demo-A:Demo-B（虚构原料比例）",
+      "value": "1:2（虚构值）",
+      "unit": "质量比",
+      "applies_to": "S1 虚构前驱液",
+      "source": "assets/example_input/protocol.md:S1 | 原文=\"按虚构质量比1:2混合\""
+    },
+    {
+      "parameter_name": "打印速度（虚构参数）",
+      "value": "20（虚构值）",
+      "unit": "mm s-1",
+      "applies_to": "S2 虚构打印步骤",
+      "source": "assets/example_input/protocol.md:S2 | 原文=\"按虚构参数20 mm s-1打印\""
+    },
+    {
+      "parameter_name": "固化时间（虚构参数）",
+      "value": "60（虚构值）",
+      "unit": "s",
+      "applies_to": "S2 虚构固化步骤",
+      "source": "assets/example_input/protocol.md:S2 | 原文=\"固化60 s\""
+    },
+    {
+      "parameter_name": "独立制备批次（虚构参数）",
+      "value": "3（虚构值）",
+      "unit": "批/组",
+      "applies_to": "Demo-G0与Demo-G1",
+      "source": "assets/example_input/plan.yaml:replicates | 原文=\"replicates: 3\""
+    },
+    {
+      "parameter_name": "电位窗口",
+      "value": "",
+      "unit": "V",
+      "applies_to": "虚构电化学测试",
+      "source": "none"
+    }
+  ],
+  "gaps": [
+    {
+      "missing_item": "电位窗口",
+      "impact": "无法复现虚构示例所示的电化学测试设置",
+      "suggested_question": "请提供实际测试的电位窗口及其方案或仪器记录出处"
+    },
+    {
+      "missing_item": "完成状态与原始结果",
+      "impact": "当前只能形成方案表述，不能形成已完成实验的结果或结论",
+      "suggested_question": "请提供实际批次执行记录与原始仪器导出文件"
+    }
+  ],
+  "status": "部分完成",
+  "uncertainties": [
+    {
+      "item": "材料记录状态（虚构示例）",
+      "detail": "输入仅包含虚构方案，没有真实执行记录或结果",
+      "resolution": "使用计划输出和方案措辞，并将完成状态列为缺口"
+    }
+  ]
+}
