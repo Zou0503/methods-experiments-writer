@@ -1,0 +1,22 @@
+{
+  "challenge_id": "product-arena-05-64faa4a2",
+  "skill_name": "methods-experiments-writer",
+  "skill_text_files": 9,
+  "skill_total_size_within_2MB": true,
+  "example_contract_validation": {
+    "command": "python submission/scripts/validate_output.py submission/assets/output_template.json",
+    "passed": true,
+    "exit_code": 0
+  },
+  "trace_validation": {
+    "command": "playground trace validate --trace trace/session_conversation.jsonl",
+    "format": "jsonl",
+    "jsonl_events": 20,
+    "usable_events": 20,
+    "valid": true
+  },
+  "trace_provenance": "Selected actual user/assistant messages exported from the visible session; no fabricated tool events or timestamps; not a complete host-native tool log",
+  "scoring_strategy_observed": "human_review_only",
+  "network_submission_performed": false,
+  "temporary_test_cases_in_submission": false
+}
